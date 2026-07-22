@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MESOB CAFE - Gradient Luxury Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Gradient Glowing Background Orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-brand">
+                <div class="brand-logo"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                <div>
+                    <h1>MESOB CAFE</h1>
+                    <p class="brand-tagline" data-en="Luxury Dining Experience" data-am="ልዩ የድግስ እና የቡና ጣዕም">Luxury Dining Experience</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="lang-toggle" class="glass-btn" aria-label="Toggle Language">አማ</button>
+                <button id="theme-toggle" class="glass-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Search Bar -->
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search-input" placeholder="Search menu..." data-en-placeholder="Search menu..." data-am-placeholder="ሜኑ ይፈልጉ...">
+        </div>
+
+        <!-- Categories Slider -->
+        <nav class="category-slider" id="category-container">
+            <!-- Injected via JS -->
+        </nav>
+
+        <!-- Menu Grid -->
+        <main class="menu-container">
+            <div class="menu-grid" id="menu-grid">
+                <!-- Injected via JS -->
+            </div>
+        </main>
+
+    </div>
+
+    <!-- Food Details Modal -->
+    <div class="modal-overlay" id="food-modal">
+        <div class="modal-card">
+            <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-img-container">
+                <img id="modal-img" src="" alt="Food Image">
+            </div>
+            <div class="modal-body">
+                <h3 id="modal-name">Food Name</h3>
+                <p id="modal-desc" class="modal-desc">Description goes here...</p>
+                <div class="modal-ingredients">
+                    <i class="fa-solid fa-seedling"></i> <span id="modal-ingredients">Ingredients list</span>
+                </div>
+                <div class="modal-footer">
+                    <span id="modal-price" class="modal-price">0 ETB</span>
+                    <button class="order-btn ripple" id="order-btn" data-en="Order Now" data-am="ይዘዙ">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Bottom Navigation -->
+    <div class="floating-nav">
+        <a href="#" class="nav-item active"><i class="fa-solid fa-utensils"></i><span data-en="Menu" data-am="ሜኑ">Menu</span></a>
+        <a href="tel:0970550916" class="nav-item call-quick"><i class="fa-solid fa-phone-volume"></i><span data-en="Call" data-am="ይደውሉ">Call</span></a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
